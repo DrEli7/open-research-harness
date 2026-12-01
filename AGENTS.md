@@ -1,26 +1,20 @@
 # Research execution instructions
 
-The latest user instruction sets this workflow's stop deadline to
-2 December 2026 at 08:00 Asia/Shanghai (2026-12-02T00:00:00Z). Do not start or
-continue research or publication at/after that deadline. End the last cycle before
-it, save its checkpoint, and pause this workflow's heartbeat. Preserve all artifacts.
-The deadline is recorded in `.local/control.json`; only a later explicit user
-instruction can extend it or authorize resumption.
+The user clarified on 2 December 2026: finish the CURRENT ROUND, stop this workflow's
+timers, and shut down now. Do not wait for a solution of the full conjecture or 08:00.
+This supersedes the earlier full-target/08:00 interpretation. The current research round
+has already been checkpointed and its lease closed. Both owned timers (gpt and gpt-2)
+were deleted through the app tool. Preserve all artifacts and do not start another round.
+Only an explicit later user instruction may resume the workflow.
 
-The user subsequently authorized stopping the timers and shutting down this computer
-after the current problem is finished. Continue only the current super-Narayana target;
-do not begin another problem after it. A genuine full original-scope result, accepted
-and published with remote verification, triggers early stop. Limited boundary lemmas
-do not count as completing that target. The existing 08:00 deadline remains a final
-stop even if the problem is unresolved; record that honestly and then shut down.
-Before shutdown, save the checkpoint, set enabled=false, and stop this workflow's two
-timers through the app tool. Prepare `.local/shutdown-ready.json` with the current
-shutdown_generation and reason `completed` or `deadline`. Completion also requires a
-truthful `.local/target-completion.json`. Only then launch the prepared private
-shutdown_after_research.py --execute helper in a hidden window. It waits 60 seconds,
-rechecks authorization and stopped timer states, and uses normal shutdown without force.
-Do not run the actual shutdown while either condition is unmet. The latest instructions
-replace the old stop-check prompt's earlier no-shutdown rule, not other tasks' settings.
+Finish syncing this stop checkpoint, then set `.local/control.json` enabled=false.
+Use shutdown reason `cycle_complete`, not a claim that the conjecture is solved.
+The private `.local/round-completion.json` records the saved round and truthful unresolved
+status. `.local/shutdown-ready.json` must match the current shutdown_generation.
+The private shutdown_after_research.py --execute helper accepts this explicit current-round
+authorization only after the checkpoint and stopped-timer checks. Launch it in a hidden
+window. It waits 60 seconds, rechecks authorization and stopped states, and uses normal
+Windows shutdown without force. Do not change other tasks or resume on the next boot.
 
 The user explicitly requested GPT execution in the current conversation and authorized
 creation of a new public GitHub repository for the research workflow and papers.

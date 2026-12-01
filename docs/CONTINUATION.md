@@ -1,20 +1,17 @@
 # Checkpoint - 2 December 2026 - Round 004
 
-Scheduled stop: the user requested 2 December 2026 at 08:00 Asia/Shanghai,
-equivalently 2026-12-02T00:00:00Z. Stop both research and automatic publication then.
-Budget the final cycle to finish/checkpoint before this time. `.local/control.json`
-and the CLI deadline guard reject new research/publication commands at the boundary;
-a scheduled stop check pauses the same heartbeat. Keep local and GitHub artifacts.
+Latest user clarification on 2 December 2026: finish the CURRENT ROUND and stop the
+timers, then shut down immediately. Do not wait for the full conjecture or 08:00.
+The current round's artifacts are saved and its lease is already closed. Both owned
+timers (gpt and gpt-2) were deleted through the app tool. No new research round is allowed
+without a later explicit user instruction. Keep all local and GitHub artifacts.
 
-Latest completion/shutdown instruction: after the current super-Narayana problem is
-genuinely finished and its verified result is saved/published, stop both owned timers
-and shut down. Do not select another problem after completion. The existing 08:00
-deadline remains; at that point checkpoint any unresolved state, stop, and shut down.
-Partial m=2,3 boundary identities do not count as finishing the original conjecture.
-The guarded private helper and its receipt requirements are described in AGENTS.md and
-`.local/shutdown-plan.json`. Setup passed 8 eligibility checks and 7 integration checks
-with sleep/process calls mocked, plus a real dry run; no actual shutdown was started.
-Both parent and stop-check prompts were updated and read back through app metadata.
+The original super-Narayana conjecture remains unresolved by this work. The m=2,3
+boundary identities remain limited internal results with uncertified novelty.
+Final synchronization is followed by local enabled=false and guarded normal shutdown,
+using a saved-round receipt rather than a full-target completion claim. The private helper
+passed 11 eligibility checks and 8 integration checks with sleep/process calls mocked.
+Actual execution status is recorded privately in `.local/shutdown-state.json`.
 
 Executor: current conversation's GPT, using the current ChatGPT/Codex subscription.
 The user authorized a new public repository and continued automatic research in this chat.
@@ -24,8 +21,8 @@ Standing authorization: the user explicitly requested continued problem solving 
 GitHub publication, then said they cannot approve each item and authorized all in-scope
 operations. Do not ask for routine item-by-item approvals. A requested global plugin
 "Allow all actions" setting was unavailable according to the platform, so it did not
-change; do not claim it did. The existing hourly heartbeat remains ACTIVE as observed
-from its own local schedule record. No duplicate automation was created.
+change; do not claim it did. The hourly heartbeat and its one-time stop check have now
+been deleted at the user's request. No duplicate automation was created.
 
 ## What was actually done
 
@@ -62,7 +59,7 @@ from its own local schedule record. No duplicate automation was created.
   `0d2677099fa006b131d9a7f340066e17731d885b`, confirmed by GitHub's branch API. Later
   checkpoint commits may follow it. Actual latest publication is in `.local/last-publish.json`.
 
-## Next actual research step
+## Archived possible next step (requires explicit resumption)
 
 The active target is `super-narayana-row-log-concavity`, Rodelet-Causse--Tevlin
 arXiv:2505.09821v1, Section 6.4 Conjecture 2. Its definition is the original unshifted
