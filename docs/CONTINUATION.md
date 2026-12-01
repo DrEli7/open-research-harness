@@ -1,5 +1,11 @@
 # Checkpoint - 1 December 2026 - Round 003
 
+Scheduled stop: the user requested 2 December 2026 at 08:00 Asia/Shanghai,
+equivalently 2026-12-02T00:00:00Z. Stop both research and automatic publication then.
+Budget the final cycle to finish/checkpoint before this time. `.local/control.json`
+and the CLI deadline guard reject new research/publication commands at the boundary;
+a scheduled stop check pauses the same heartbeat. Keep local and GitHub artifacts.
+
 Executor: current conversation's GPT, using the current ChatGPT/Codex subscription.
 The user authorized a new public repository and continued automatic research in this chat.
 No Go, Qwen, external model API, or new Codex chat is used. Do not alter global routing.
@@ -121,10 +127,14 @@ repository alone uses direct GitHub connectivity and the existing `gh auth git-c
 helper, avoiding a stale localhost proxy and a hanging unrelated credential flow. Global
 Git, account, ChatGPT and GoFlow configuration were left unchanged.
 
-The current regression suite has 40 passing tests, bound to code hash
-`78976305dfd4fa12373b14f42f6d19f582d7c71405359eff9edb942160492a51` in
-`runs/validation-78976305dfd4fa12/`. Current `verify` checks saved witnesses, snapshot
+The current regression suite has 42 passing tests, bound to code hash
+`16f57a06f930dcde7f03da5b0168119493abbc6f822565665beaae472d2868b2` in
+`runs/validation-16f57a06f930dcde/`. This includes the exact stop boundary and timezone
+checks. Current `verify` checks saved witnesses, snapshot
 hashes and calibration case accounting without rerunning the unchanged full probes.
 The same heartbeat was updated through the app tool to remove its obsolete two-arc
 priority and use this new checkpoint. Its status remained ACTIVE; no new task was created.
+The later user stop request added an end time to that heartbeat and a separate one-time
+08:00 stop check in the same conversation. Its private identity is in
+`.local/stop-schedule.json`. These changes were confirmed by the app tool.
 The research infrastructure and diagnostics are not solved original public problems.

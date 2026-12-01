@@ -12,6 +12,7 @@ import sys
 import time
 import uuid
 from math import comb
+from datetime import datetime, timezone
 from pathlib import Path
 
 from research_harness.core import (EvidenceError, check_manifest, digest, load_problems,
@@ -24,6 +25,23 @@ from research_harness.validation import check, require_validation
 from research_harness.publish import audit_releases, public_files, publish, release
 
 ROOT = Path(__file__).resolve().parent
+
+
+def require_running(root, now=None):
+    path = Path(root) / ".local/control.json"
+    control = read_json(path) if path.exists() else {"enabled": True}
+    if control.get("enabled") is False:
+        raise EvidenceError("Research is stopped by the user")
+    if control.get("stop_at"):
+        try:
+            deadline = datetime.fromisoformat(control["stop_at"].replace("Z", "+00:00"))
+        except (ValueError, AttributeError) as exc:
+            raise EvidenceError("Invalid research stop deadline") from exc
+        if deadline.tzinfo is None:
+            raise EvidenceError("Research stop deadline must include a timezone")
+        if (now or datetime.now(timezone.utc)) >= deadline:
+            raise EvidenceError("Research stop deadline reached")
+    return control
 
 
 def verify(root, require_visual_review=True):
@@ -91,11 +109,9 @@ def verify(root, require_visual_review=True):
 
 
 def cycle_start(root):
+    require_running(root)
     local = root / ".local"
     local.mkdir(exist_ok=True)
-    control = local / "control.json"
-    if control.exists() and read_json(control).get("enabled") is False:
-        raise EvidenceError("Research is stopped by the user")
     lease_path = local / "cycle-lease.json"
     lease = {"run_id": uuid.uuid4().hex, "started_at": utc_now(), "expires_epoch": time.time() + 7200}
     try:
@@ -234,8 +250,12 @@ def main(argv=None):
     pub.add_argument("--message", required=True)
     args = parser.parse_args(argv)
     try:
+        if args.command in {"cycle-start", "experiment", "diagnose", "build-note", "check", "reproduce", "gate", "release", "publish"}:
+            require_running(ROOT)
         if args.command == "status":
             result = {"executor": "current-chat-gpt", "shortlist": shortlist(ROOT),
+                      "control": read_json(ROOT / ".local/control.json")
+                      if (ROOT / ".local/control.json").exists() else {"enabled": True},
                       "publication": read_json(ROOT / ".local/last-publish.json")
                       if (ROOT / ".local/last-publish.json").exists() else None,
                       "lease": read_json(ROOT / ".local/cycle-lease.json")

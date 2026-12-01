@@ -1,5 +1,12 @@
 # Research execution instructions
 
+The latest user instruction sets this workflow's stop deadline to
+2 December 2026 at 08:00 Asia/Shanghai (2026-12-02T00:00:00Z). Do not start or
+continue research or publication at/after that deadline. End the last cycle before
+it, save its checkpoint, and pause this workflow's heartbeat. Preserve all artifacts.
+The deadline is recorded in `.local/control.json`; only a later explicit user
+instruction can extend it or authorize resumption.
+
 The user explicitly requested GPT execution in the current conversation and authorized
 creation of a new public GitHub repository for the research workflow and papers.
 On 1 December 2026 the user explicitly reaffirmed standing authorization for the

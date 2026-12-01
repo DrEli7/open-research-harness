@@ -4,8 +4,9 @@ import shutil
 import subprocess
 from pathlib import Path
 from unittest.mock import patch
+from datetime import datetime, timezone
 
-from harness import cycle_finish, cycle_start
+from harness import cycle_finish, cycle_start, require_running
 from research_harness.core import EvidenceError, read_json, write_json
 from research_harness.publish import publish, validate_index_bytes
 
@@ -34,6 +35,19 @@ class OperationTests(unittest.TestCase):
         write_json(self.root / ".local/control.json", {"enabled": False})
         with self.assertRaisesRegex(EvidenceError, "stopped by the user"):
             cycle_start(self.root)
+
+    def test_deadline_uses_the_requested_timezone_and_blocks_at_the_exact_boundary(self):
+        write_json(self.root / ".local/control.json", {"enabled": True, "stop_at": "2026-12-02T08:00:00+08:00"})
+        self.assertTrue(require_running(self.root, datetime(2026, 12, 1, 23, 59, 59, tzinfo=timezone.utc))["enabled"])
+        for stamp in (datetime(2026, 12, 2, 0, 0, 0, tzinfo=timezone.utc),
+                      datetime(2026, 12, 2, 1, 0, 0, tzinfo=timezone.utc)):
+            with self.assertRaisesRegex(EvidenceError, "deadline reached"):
+                require_running(self.root, stamp)
+
+    def test_deadline_without_timezone_is_not_silently_accepted(self):
+        write_json(self.root / ".local/control.json", {"enabled": True, "stop_at": "2026-12-02T08:00:00"})
+        with self.assertRaisesRegex(EvidenceError, "timezone"):
+            require_running(self.root)
 
     def test_expired_lease_needs_explicit_reconciliation(self):
         write_json(self.root / ".local/cycle-lease.json", {"run_id": "old", "expires_epoch": 0})
