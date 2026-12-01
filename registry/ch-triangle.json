@@ -14,9 +14,13 @@
     "checked_at": "2026-12-01T13:15:32+00:00",
     "basis": "A November 2026 primary preprint still identifies the Caccetta-Haggkvist conjecture as open and treats sufficiently long exact cycles. Bounded searches found no resolution of the one-third triangle case. This is not a guarantee of global novelty."
   },
-  "scores": {"significance": 5, "tractability": 2, "verifiability": 5},
+  "scores": {
+    "significance": 5,
+    "tractability": 2,
+    "verifiability": 5
+  },
   "score_rationale": "A classical structural conjecture connecting local degree to short directed cycles. Full resolution is difficult; explicit witnesses admit small exact independent verifiers.",
-  "stalled_rounds": 0,
+  "stalled_rounds": 1,
   "sources": [
     {
       "title": "Counting flags in triangle-free digraphs",
@@ -43,16 +47,28 @@
     {
       "query": "site.arxiv.org Caccetta conjecture 2026",
       "checked_at": "2026-12-01T13:15:32+00:00",
-      "source_urls": ["https://arxiv.org/abs/2611.22909"],
+      "source_urls": [
+        "https://arxiv.org/abs/2611.22909"
+      ],
       "finding": "Located a recent primary statement that the conjecture remains open."
     },
     {
       "query": "site.arxiv.org Caccetta triangle 2026 2025; Caccetta supersaturation triangles",
       "checked_at": "2026-12-01T13:15:32+00:00",
-      "source_urls": ["https://arxiv.org/abs/0908.2791v4"],
+      "source_urls": [
+        "https://arxiv.org/abs/0908.2791v4"
+      ],
       "finding": "No accepted resolution located in these bounded searches. Older work supplies a baseline, not a new contribution. Search results alone do not certify absence of prior work."
     }
   ],
-  "next_action": "Calibrate exact graph verifiers, reproduce the n=3d+1 sharpness family, and search n=3d for d=6,7,8. Save failures and witnesses; derive structural constraints before launching further searches.",
-  "claim_status": "no_new_result"
+  "next_action": "Derive the exact interaction of two coordinated arc replacements before new experiments; check whether the strong Seymour matching conjecture is still unresolved. Do not repeat the baseline or same seeds.",
+  "claim_status": "no_new_result",
+  "last_round": {
+    "completed_at": "2026-12-01T14:12:50+00:00",
+    "new_mathematical_result": false,
+    "search_run": "ch-20261201T132416Z-3586baf8",
+    "diagnostic_run": "diagnostic-20261201T132709Z-6dd54fac",
+    "review": "research/ch-triangle/round-001-review.md",
+    "finding": "Known circulant starting points are strict single-arc local minima; this is a search diagnostic, not a global result."
+  }
 }

@@ -27,6 +27,17 @@ No Go, Qwen, external model API, or new Codex chat is used. Do not alter global 
   search barrier. It is elementary calibration, with no claim of novelty or global optimality.
 - Generated a Markdown/TeX/PDF/BibTeX research note. It is not a new-result paper and does
   not pass the new-result gate. The paper directory remains empty of result releases.
+- The final two PDF pages were rendered and visually inspected. The actual same-chat
+  mathematical review is in `research/ch-triangle/round-001-review.md`.
+- All 31 current regression tests passed; the real output is bound to code hash
+  `394e3201d5eddaf320d9c3b0b8af8dac046a89cf2e7a7dfc91830286978ea787` in
+  `runs/validation-394e3201d5eddaf3/`. Rechecking unchanged code reuses this evidence.
+- The hourly same-conversation heartbeat was created and observed ACTIVE. Its private
+  scheduler identity is in `.local/scheduler.json`. The initial research lease was closed
+  with its exact original run ID; the next cycle can acquire a new lease.
+- The first public bootstrap publication reached commit
+  `0d2677099fa006b131d9a7f340066e17731d885b`, confirmed by GitHub's branch API. Later
+  checkpoint commits may follow it. Actual latest publication is in `.local/last-publish.json`.
 
 ## Next actual research step
 
@@ -70,3 +81,7 @@ account permission was expanded. Local tests and evidence gates are mandatory. T
 repository alone uses direct GitHub connectivity and the existing `gh auth git-credential`
 helper, avoiding a stale localhost proxy and a hanging unrelated credential flow. Global
 Git, account, ChatGPT and GoFlow configuration were left unchanged.
+
+The CH target's stalled-round count is one because this cycle established an internal
+diagnostic but made no new progress on the original mathematical claim. The research
+infrastructure is ready; do not count building it as a solved public problem.
