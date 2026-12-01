@@ -1,0 +1,16 @@
+{
+  "run_id": "two-arc-round-002",
+  "problem_id": "ch-triangle",
+  "started_at": "2026-12-01T14:28:20+00:00",
+  "finished_at": "2026-12-01T14:28:20+00:00",
+  "elapsed_seconds": 0.6511748999982956,
+  "executor": "current-chat-gpt",
+  "results_path": "runs/two-arc-round-002/results.json",
+  "artifacts": {
+    "runs/two-arc-round-002/code/diagnostics.py": "3c287fa3256505b412b6df88b290f61ba6a2289377f5a34b4527c6e37788dc44",
+    "runs/two-arc-round-002/code/graphs.py": "5388eb7724b5ababa5645aea2ddeca06de6981b760d51bc26b1195db224fc633",
+    "runs/two-arc-round-002/results.json": "b50f852781ca2c923ef1de0e6280be73a11ac12150bc3afcfddeccfdcba26168"
+  },
+  "candidate_hash": "f8b0c88d9c7af00c3858df6a9f2744bc833b7429bf349398b139be2be38b0459",
+  "conclusion": "strict two-arc local minimum at each tested d; no original conjecture resolution"
+}

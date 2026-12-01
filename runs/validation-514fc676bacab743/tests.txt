@@ -1,0 +1,39 @@
+test_credential_patterns_block_publication (test_evidence.EvidenceTests.test_credential_patterns_block_publication) ... ok
+test_empty_and_duplicate_evidence_are_rejected (test_evidence.EvidenceTests.test_empty_and_duplicate_evidence_are_rejected) ... ok
+test_hash_review_detects_tampering (test_evidence.EvidenceTests.test_hash_review_detects_tampering) ... ok
+test_historical_release_is_frozen_against_working_file_changes (test_evidence.EvidenceTests.test_historical_release_is_frozen_against_working_file_changes) ... ok
+test_known_baseline_and_incomplete_solution_cannot_be_released (test_evidence.EvidenceTests.test_known_baseline_and_incomplete_solution_cannot_be_released) ... ok
+test_modified_paper_is_rejected_after_positive_review (test_evidence.EvidenceTests.test_modified_paper_is_rejected_after_positive_review) ... ok
+test_numerical_evidence_is_not_a_proof_method (test_evidence.EvidenceTests.test_numerical_evidence_is_not_a_proof_method) ... ok
+test_paper_directory_without_release_record_is_rejected (test_evidence.EvidenceTests.test_paper_directory_without_release_record_is_rejected) ... ok
+test_paths_cannot_escape_workspace (test_evidence.EvidenceTests.test_paths_cannot_escape_workspace) ... ok
+test_private_files_are_excluded_and_unexpected_files_block (test_evidence.EvidenceTests.test_private_files_are_excluded_and_unexpected_files_block) ... ok
+test_review_and_search_must_be_fresh (test_evidence.EvidenceTests.test_review_and_search_must_be_fresh) ... ok
+test_review_requires_explicit_statement_and_proof_files (test_evidence.EvidenceTests.test_review_requires_explicit_statement_and_proof_files) ... ok
+test_stale_naive_and_future_dates_are_not_fresh (test_evidence.EvidenceTests.test_stale_naive_and_future_dates_are_not_fresh) ... ok
+test_structural_gate_requires_every_review_dimension (test_evidence.EvidenceTests.test_structural_gate_requires_every_review_dimension) ... ok
+test_unresolved_status_does_not_override_significance_or_staleness (test_evidence.EvidenceTests.test_unresolved_status_does_not_override_significance_or_staleness) ... ok
+test_circulants_are_strict_single_arc_local_minima (test_graphs.GraphTests.test_circulants_are_strict_single_arc_local_minima) ... ok
+test_complete_triangle_has_no_legal_single_arc_move (test_graphs.GraphTests.test_complete_triangle_has_no_legal_single_arc_move) ... ok
+test_exact_sharpness_family_and_boundary (test_graphs.GraphTests.test_exact_sharpness_family_and_boundary) ... ok
+test_exact_triangle_algorithms_agree_on_all_graphs_through_order_four (test_graphs.GraphTests.test_exact_triangle_algorithms_agree_on_all_graphs_through_order_four) ... ok
+test_rejects_wrong_graph_model (test_graphs.GraphTests.test_rejects_wrong_graph_model) ... ok
+test_relabeling_preserves_triangle_count (test_graphs.GraphTests.test_relabeling_preserves_triangle_count) ... ok
+test_resource_bounds_are_enforced (test_graphs.GraphTests.test_resource_bounds_are_enforced) ... ok
+test_seeded_search_is_reproducible_and_degree_preserving (test_graphs.GraphTests.test_seeded_search_is_reproducible_and_degree_preserving) ... ok
+test_small_calibration_is_labeled_as_known (test_graphs.GraphTests.test_small_calibration_is_labeled_as_known) ... ok
+test_triangle_and_transitive_tournament (test_graphs.GraphTests.test_triangle_and_transitive_tournament) ... ok
+test_cycle_lease_excludes_overlapping_writer_and_checks_owner (test_operations.OperationTests.test_cycle_lease_excludes_overlapping_writer_and_checks_owner) ... ok
+test_expired_lease_needs_explicit_reconciliation (test_operations.OperationTests.test_expired_lease_needs_explicit_reconciliation) ... ok
+test_index_check_detects_post_staging_changes (test_operations.OperationTests.test_index_check_detects_post_staging_changes) ... ok
+test_publication_cannot_target_another_repository (test_operations.OperationTests.test_publication_cannot_target_another_repository) ... ok
+test_publication_does_not_stage_or_push_from_another_branch (test_operations.OperationTests.test_publication_does_not_stage_or_push_from_another_branch) ... ok
+test_user_stop_flag_prevents_new_cycle (test_operations.OperationTests.test_user_stop_flag_prevents_new_cycle) ... ok
+test_complete_neighborhood_matches_independent_arc_set_enumerator (test_two_arc.TwoArcTests.test_complete_neighborhood_matches_independent_arc_set_enumerator) ... ok
+test_probe_budget_is_bounded (test_two_arc.TwoArcTests.test_probe_budget_is_bounded) ... ok
+test_two_arc_probe_preserves_full_degree_and_orientation (test_two_arc.TwoArcTests.test_two_arc_probe_preserves_full_degree_and_orientation) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 1.237s
+
+OK

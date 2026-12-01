@@ -4,6 +4,13 @@ Executor: current conversation's GPT, using the current ChatGPT/Codex subscripti
 The user authorized a new public repository and continued automatic research in this chat.
 No Go, Qwen, external model API, or new Codex chat is used. Do not alter global routing.
 
+Standing authorization: the user explicitly requested continued problem solving and
+GitHub publication, then said they cannot approve each item and authorized all in-scope
+operations. Do not ask for routine item-by-item approvals. A requested global plugin
+"Allow all actions" setting was unavailable according to the platform, so it did not
+change; do not claim it did. The existing hourly heartbeat remains ACTIVE as observed
+from its own local schedule record. No duplicate automation was created.
+
 ## What was actually done
 
 - Created a dedicated research harness, a problem registry, evidence hashes, cycle leases,
@@ -41,18 +48,33 @@ No Go, Qwen, external model API, or new Codex chat is used. Do not alter global 
 
 ## Next actual research step
 
-Do not repeat the baseline, the same seed batch, or the one-arc diagnostic. First inspect
-whether a coordinated two-arc move can cross the barrier without increasing the score.
-Derive the exact interaction term between the two replacements before coding a bounded
-enumerator. Any exhaustive neighborhood statement must retain its finite/local scope.
-If this yields no useful structural direction, park this heuristic route rather than
-claiming progress from larger seed counts.
+Round 002 completed the full two-arc question, including coincident tails and simultaneous
+arc reversals. The exact two-row interaction and reversal cases prove a strictly positive
+triangle increment for all d >= 2 in C(3d,d). This is an internal local diagnostic with no
+established novelty and does not solve the original conjecture. The frozen finite probe
+is `runs/two-arc-round-002/`: 24, 309, 1,650 and 15,630 anchored changes at d=2,3,4,6,
+all with minimum increment one. Independent arc-set enumeration agrees for d=2,3.
+Read `research/ch-triangle/round-002-two-arc.md` for the exact proof and scope.
 
-In parallel only in the editorial sense, check the precise matching strengthening in
-arXiv:2607.18047v1 Conjectures 1.2 and 1.3 against the September and November full proofs
-of the weaker conjecture. This is a literature task within the same GPT conversation,
-not authorization for another model session. If still unresolved, a complete matching
-certificate/Hall obstruction search could be more tractable than the classical main target.
+Do not repeat baseline, seed batches, single-arc or two-arc diagnostics. Do not launch a
+three-arc benchmark just to produce another note. Identify a structurally different
+attack on the original target, or screen a more tractable explicitly posed valuable open
+problem. The CH stalled-round count is two; park it after the next stalled round, or
+earlier if the lack of a credible route is clear.
+
+The strong Seymour matching candidate remains on hold. The November cardinality proof's
+Hall assignment does not directly supply the requested root-neighborhood matching.
+A later author-site summary claims a 36-vertex blowup counterexample, but its original
+page returned HTTP 403 and no certificate or full proof was obtained. This claim is
+unverified here. Read `research/strong-seymour/round-002-status.md`; obtain a primary
+copy/certificate and verify it before classifying the conjecture as resolved or safely open.
+Do not turn inaccessible source material into an openness or novelty claim.
+
+The AustinBGibbons/ssnc notebook proposes a quantitative Nine-Mass conjecture for regular
+tournaments. It is a separate intake lead, not an adopted target or a result of this
+project. Its significance, exact statement, priors and status need screening. Other
+mathematics/CS/cryptography/physics directions remain allowed; do not stay in graph theory
+merely because the first verifier was written for graphs.
 
 For replacement targets, favor precise conjectures in recent original papers with meaningful
 structural gaps and independently checkable outputs. Avoid manufacturing a weak surrogate.
@@ -82,6 +104,8 @@ repository alone uses direct GitHub connectivity and the existing `gh auth git-c
 helper, avoiding a stale localhost proxy and a hanging unrelated credential flow. Global
 Git, account, ChatGPT and GoFlow configuration were left unchanged.
 
-The CH target's stalled-round count is one because this cycle established an internal
-diagnostic but made no new progress on the original mathematical claim. The research
-infrastructure is ready; do not count building it as a solved public problem.
+The current regression suite has 35 passing tests, bound to code hash
+`5ead14050a27d1fa894048af8e2b851691bfb228fe6042816f2dfa27c7436240` in
+`runs/validation-5ead14050a27d1fa/`. Current `verify` checks the new run's saved exact
+two-arc witnesses and scope without blindly rerunning the unchanged full enumeration.
+The research infrastructure and diagnostics are not solved original public problems.

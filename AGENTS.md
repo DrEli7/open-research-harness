@@ -2,6 +2,12 @@
 
 The user explicitly requested GPT execution in the current conversation and authorized
 creation of a new public GitHub repository for the research workflow and papers.
+On 1 December 2026 the user explicitly reaffirmed standing authorization for the
+whole research pipeline and said they cannot watch the computer or approve each item.
+Perform necessary in-scope edits, research, tests, document generation and publication
+to the authorized repository without asking for item-by-item confirmation. Quality
+reviews are GPT work, not requests for user approval. If an actual platform restriction
+blocks an action, checkpoint it and continue permitted work without repeated prompts.
 Continue in that same conversation. Use the current ChatGPT/Codex GPT subscription.
 Do not delegate inference to Go, Qwen, an external API, another chat, or a background
 model runner unless the user later changes this instruction. Preserve global account,

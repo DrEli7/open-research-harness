@@ -11,10 +11,14 @@
   },
   "open_status": {
     "assessment": "needs_followup",
-    "checked_at": "2026-12-01T13:15:32+00:00",
-    "basis": "Explicitly proposed in July 2026. The original cardinality conjecture has since received proofs. The relation of their arguments to this stronger matching statement must be checked before admission as an open target."
+    "checked_at": "2026-12-01T15:23:37+00:00",
+    "basis": "A later author-site summary claims a 36-vertex blowup counterexample. The original page returned HTTP 403 and no proof or certificate was obtained, so the claim remains unverified and admission as an open target is on hold."
   },
-  "scores": {"significance": 4, "tractability": 3, "verifiability": 5},
+  "scores": {
+    "significance": 4,
+    "tractability": 3,
+    "verifiability": 5
+  },
   "stalled_rounds": 0,
   "sources": [
     {
@@ -36,16 +40,38 @@
       "checked_at": "2026-12-01T13:15:32+00:00",
       "locator": "Abstract and Theorem 1.1",
       "finding": "Proves the original second-neighborhood cardinality statement; implications for the stronger matching version need a separate examination."
+    },
+    {
+      "title": "Seymour second-neighborhood problem: small blowups and related results, author-site research summary",
+      "url": "https://mathdiscoveries.org/research",
+      "primary": true,
+      "version": "site entry dated 25 November 2026; full text unavailable here",
+      "checked_at": "2026-12-01T15:23:37+00:00",
+      "locator": "research summary indexed under Seymour; original returned HTTP 403",
+      "finding": "Unverified claim of a 36-vertex blowup with no strong Seymour vertex; no certificate was obtained.",
+      "access": "search-index summary only; not a checked proof"
     }
   ],
   "searches": [
     {
       "query": "second neighborhood matching conjecture 2026 Bai Li Park; matching strengthening Seymour proof 2026",
       "checked_at": "2026-12-01T13:15:32+00:00",
-      "source_urls": ["https://arxiv.org/html/2607.18047v1", "https://arxiv.org/html/2611.32872v1"],
+      "source_urls": [
+        "https://arxiv.org/html/2607.18047v1",
+        "https://arxiv.org/html/2611.32872v1"
+      ],
       "finding": "Found the original strengthening and recent proofs of the weaker conjecture. Admission is held pending implication and forward-literature checks."
+    },
+    {
+      "query": "strong Seymour counterexample; strong Seymour disprove; Seymour Q15 36; site:mathdiscoveries.org Seymour blowups",
+      "checked_at": "2026-12-01T15:23:37+00:00",
+      "source_urls": [
+        "https://mathdiscoveries.org/research",
+        "https://arxiv.org/html/2611.32872v1"
+      ],
+      "finding": "Found a potentially resolving claim but could not inspect its primary proof; hold the candidate rather than assume open or resolved."
     }
   ],
-  "next_action": "Read the September and November proofs for an implication to complete matching; investigate subsequent citations of arXiv:2607.18047. Reject if already implied or resolved.",
+  "next_action": "Obtain and independently check a primary copy or explicit 36-vertex certificate. If inaccessible, keep on hold and screen a different original open target.",
   "claim_status": "not_admitted"
 }

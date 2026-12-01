@@ -1,0 +1,153 @@
+{
+  "profiles": [
+    {
+      "d": 2,
+      "n": 6,
+      "original_triangles": 2,
+      "scope": "complete two-arc replacements, one changed tail anchored at 0 by translation",
+      "anchored_changes": 24,
+      "same_tail_changes": 0,
+      "distinct_tail_changes": 24,
+      "changes_reversing_a_removed_arc": 8,
+      "triangle_delta_histogram": {
+        "1": 2,
+        "2": 14,
+        "3": 6,
+        "4": 2
+      },
+      "minimum_delta": 1,
+      "best_adjacency_rows": [
+        12,
+        5,
+        24,
+        48,
+        33,
+        3
+      ],
+      "independent_oracle_cross_checks": 2,
+      "is_new_mathematical_result": false,
+      "proves_original_conjecture": false
+    },
+    {
+      "d": 3,
+      "n": 9,
+      "original_triangles": 3,
+      "scope": "complete two-arc replacements, one changed tail anchored at 0 by translation",
+      "anchored_changes": 309,
+      "same_tail_changes": 3,
+      "distinct_tail_changes": 306,
+      "changes_reversing_a_removed_arc": 36,
+      "triangle_delta_histogram": {
+        "1": 2,
+        "2": 22,
+        "3": 74,
+        "4": 114,
+        "5": 81,
+        "6": 16
+      },
+      "minimum_delta": 1,
+      "best_adjacency_rows": [
+        28,
+        13,
+        56,
+        112,
+        224,
+        448,
+        385,
+        259,
+        7
+      ],
+      "independent_oracle_cross_checks": 4,
+      "is_new_mathematical_result": false,
+      "proves_original_conjecture": false
+    },
+    {
+      "d": 4,
+      "n": 12,
+      "original_triangles": 4,
+      "scope": "complete two-arc replacements, one changed tail anchored at 0 by translation",
+      "anchored_changes": 1650,
+      "same_tail_changes": 18,
+      "distinct_tail_changes": 1632,
+      "changes_reversing_a_removed_arc": 96,
+      "triangle_delta_histogram": {
+        "1": 2,
+        "2": 29,
+        "3": 118,
+        "4": 308,
+        "5": 458,
+        "6": 453,
+        "7": 219,
+        "8": 63
+      },
+      "minimum_delta": 1,
+      "best_adjacency_rows": [
+        60,
+        29,
+        120,
+        240,
+        480,
+        960,
+        1920,
+        3840,
+        3585,
+        3075,
+        2055,
+        15
+      ],
+      "independent_oracle_cross_checks": 5,
+      "is_new_mathematical_result": false,
+      "proves_original_conjecture": false
+    },
+    {
+      "d": 6,
+      "n": 18,
+      "original_triangles": 6,
+      "scope": "complete two-arc replacements, one changed tail anchored at 0 by translation",
+      "anchored_changes": 15630,
+      "same_tail_changes": 150,
+      "distinct_tail_changes": 15480,
+      "changes_reversing_a_removed_arc": 360,
+      "triangle_delta_histogram": {
+        "1": 2,
+        "2": 43,
+        "3": 246,
+        "4": 849,
+        "5": 1507,
+        "6": 2171,
+        "7": 2770,
+        "8": 3007,
+        "9": 2229,
+        "10": 1571,
+        "11": 910,
+        "12": 325
+      },
+      "minimum_delta": 1,
+      "best_adjacency_rows": [
+        252,
+        125,
+        504,
+        1008,
+        2016,
+        4032,
+        8064,
+        16128,
+        32256,
+        64512,
+        129024,
+        258048,
+        253953,
+        245763,
+        229383,
+        196623,
+        131103,
+        63
+      ],
+      "independent_oracle_cross_checks": 19,
+      "is_new_mathematical_result": false,
+      "proves_original_conjecture": false
+    }
+  ],
+  "new_mathematical_result": false,
+  "scope": "exact finite local-neighborhood diagnostic only"
+}

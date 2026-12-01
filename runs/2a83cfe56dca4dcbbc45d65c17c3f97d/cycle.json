@@ -1,0 +1,8 @@
+{
+  "run_id": "2a83cfe56dca4dcbbc45d65c17c3f97d",
+  "started_at": "2026-12-01T14:15:32+00:00",
+  "finished_at": "2026-12-01T15:23:39+00:00",
+  "executor": "current-chat-gpt",
+  "summary": "Completed and cross-checked the exact two-arc local-neighborhood subproblem, recorded an unverified later resolution claim for the matching candidate, and persisted standing authorization; original open targets remain unresolved here.",
+  "next_action": "Select a structurally different original attack or a new valuable open problem; investigate the primary 36-vertex matching claim without assuming a resolution."
+}

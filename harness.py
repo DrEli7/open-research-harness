@@ -17,7 +17,7 @@ from research_harness.core import (EvidenceError, check_manifest, digest, load_p
     manifest, problem, read_json, release_gate, safe_path, shortlist, utc_now,
     validate_problem, write_json)
 from research_harness.graphs import baseline, circulant, search_ch, verify_ch_counterexample
-from research_harness.diagnostics import single_arc_profile
+from research_harness.diagnostics import single_arc_profile, verify_two_arc_profile
 from research_harness.notes import build_baseline_note
 from research_harness.validation import check, require_validation
 from research_harness.publish import audit_releases, public_files, publish, release
@@ -58,6 +58,9 @@ def verify(root, require_visual_review=True):
         for item in results.get("local_move_profiles", []):
             if single_arc_profile(item["adjacency_rows"]) != item:
                 raise EvidenceError("Local move diagnostic disagrees with exhaustive recheck")
+        if results.get("scope") == "exact finite local-neighborhood diagnostic only":
+            for profile in results["profiles"]:
+                verify_two_arc_profile(profile)
         checked_runs += 1
     for path in (root / "research").glob("*/notes/*/note.json"):
         note = read_json(path)

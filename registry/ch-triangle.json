@@ -20,7 +20,7 @@
     "verifiability": 5
   },
   "score_rationale": "A classical structural conjecture connecting local degree to short directed cycles. Full resolution is difficult; explicit witnesses admit small exact independent verifiers.",
-  "stalled_rounds": 1,
+  "stalled_rounds": 2,
   "sources": [
     {
       "title": "Counting flags in triangle-free digraphs",
@@ -61,14 +61,13 @@
       "finding": "No accepted resolution located in these bounded searches. Older work supplies a baseline, not a new contribution. Search results alone do not certify absence of prior work."
     }
   ],
-  "next_action": "Derive the exact interaction of two coordinated arc replacements before new experiments; check whether the strong Seymour matching conjecture is still unresolved. Do not repeat the baseline or same seeds.",
+  "next_action": "Choose a structurally different attack or screen another precise valuable open problem. Do not repeat local-neighborhood benchmarks; park after a third stalled round.",
   "claim_status": "no_new_result",
   "last_round": {
-    "completed_at": "2026-12-01T14:12:50+00:00",
+    "completed_at": "2026-12-01T15:23:37+00:00",
     "new_mathematical_result": false,
-    "search_run": "ch-20261201T132416Z-3586baf8",
-    "diagnostic_run": "diagnostic-20261201T132709Z-6dd54fac",
-    "review": "research/ch-triangle/round-001-review.md",
-    "finding": "Known circulant starting points are strict single-arc local minima; this is a search diagnostic, not a global result."
+    "run": "two-arc-round-002",
+    "review": "research/ch-triangle/round-002-two-arc.md",
+    "finding": "Completed the two-arc local-neighborhood subproblem including coordinated reversals; no new conclusion about the original conjecture."
   }
 }
