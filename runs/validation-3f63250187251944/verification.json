@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-01T13:34:21+00:00",
+  "exit_code": 0,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "code_artifacts": {
+    ".gitattributes": "dd3124757fe8547a5d880aa31f8990e6e41b8530d0ae82153834f5c1a2a7a106",
+    ".github/workflows/verify.yml": "a9437119c4a49364b9578b668829fb7045330ccf800c1fec341264e59995f90f",
+    "harness.py": "a4a94f8b462f3fe17f323cd556bdcb34d782f50ee10619d36ebeab2e0bcab2da",
+    "pipeline.json": "d02819dde93f5d99a3b9d2458a6da07cd858e374e51b8b23e2db4d953317a979",
+    "research_harness/__init__.py": "4522502e6a45fbe873fafc77b8cd102cbb3f6e159be3ebd085153ac1a40cce5f",
+    "research_harness/core.py": "da08dcd38fc22ef5f2429259a37a1888af9072aea81a92db9a7a34ad5d6a1a9c",
+    "research_harness/diagnostics.py": "155c0e148d0408ce4ceff28ef1322e163bcdbcacc0c6ccdb0c9ad1d9617bc391",
+    "research_harness/graphs.py": "5388eb7724b5ababa5645aea2ddeca06de6981b760d51bc26b1195db224fc633",
+    "research_harness/notes.py": "7cccec06b678c997539881e465e254816748ee823c5ab6f6fb98483d7381bbcc",
+    "research_harness/publish.py": "5af1114c3d34cbe3eecc4e452d7c578c3731d94648a409f9d493e30b9712af0a",
+    "research_harness/validation.py": "341b2bb4099342350a6ef840a0918bf27210e9aa3342efd80686b698ef10f523",
+    "tests/test_evidence.py": "c5c868ea5fa7f6eb55b61a5f277b9a6579e467530846b2dd7a03f6bf92a605cd",
+    "tests/test_graphs.py": "e872a62278a5ecaaa6faa715606d5af7612c4fd43d87c4e16fbd378c1d03e5cd",
+    "tests/test_operations.py": "35893a65278b8345bcbe6283e1b7e53561c3b3af230baa67e6ff75b662ee2ab7"
+  },
+  "code_hash": "3f63250187251944a0b71ddf7d233c989d1dca718250f530f893a4c1ca12e308",
+  "test_output_artifacts": {
+    "runs/validation-3f63250187251944/tests.txt": "4b80b3d87f138139aa86c064f3afba29d3396397bf11e33868a9b8d644a38164"
+  },
+  "evidence": "runs/validation-3f63250187251944/tests.txt"
+}

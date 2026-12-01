@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_id": "ch-20261201T132416Z-3586baf8",
+  "problem_id": "ch-triangle",
+  "started_at": "2026-12-01T13:24:16+00:00",
+  "finished_at": "2026-12-01T13:24:18+00:00",
+  "executor": "current-chat-gpt",
+  "model_deployment_id": "not_exposed",
+  "python": "3.13.9",
+  "platform": "Windows",
+  "parameters": {
+    "seeds": 12,
+    "steps": 2500,
+    "seed_offset": 0,
+    "include_baseline": true
+  },
+  "results_path": "runs/ch-20261201T132416Z-3586baf8/results.json",
+  "artifacts": {
+    "runs/ch-20261201T132416Z-3586baf8/code/graphs.py": "5388eb7724b5ababa5645aea2ddeca06de6981b760d51bc26b1195db224fc633",
+    "runs/ch-20261201T132416Z-3586baf8/problem.json": "e36fa19c3a4a1974ed2ca3c1f6e7d6a9eda93a19a91870355fb4528e33f37026",
+    "runs/ch-20261201T132416Z-3586baf8/results.json": "529b47d9631c848397462a0be5170ce95b5ab52e2e5847c6ed0361eaf461d196"
+  },
+  "candidate_hash": "7bcc13b3d4591b4ca5b919a6a62aca76525bed85332a3637d7a9d671a48d66b3",
+  "conclusion": "exact witness checks; heuristic absence is not a proof"
+}

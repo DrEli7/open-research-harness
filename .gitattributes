@@ -1,0 +1,2 @@
+# Research manifests hash exact bytes. Disable checkout/commit newline conversion.
+* -text

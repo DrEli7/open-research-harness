@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "Open Research Harness",
+  "executor": "current-chat-gpt",
+  "repository": "DrEli7/open-research-harness",
+  "branch": "main",
+  "open_status_max_age_days": 30,
+  "release_search_max_age_days": 7,
+  "minimum_significance": 4,
+  "max_stalled_rounds": 3,
+  "round_time_budget_minutes": 45,
+  "experiment_time_budget_seconds": 120,
+  "max_active_problems": 2,
+  "publication_authorized": true,
+  "notes_are_not_papers": true,
+  "external_model_calls": false
+}

@@ -1,0 +1,26 @@
+# Reference template only. This file is deliberately not an active GitHub workflow.
+# The existing GitHub login has no workflow scope; local checks guard publication.
+name: Verify research evidence
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the reviewed tree
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Run evidence and exact-graph regression checks
+        run: python3 -m unittest discover -s tests -v
+      - name: Check manifests, certificates and paper gates
+        run: python3 harness.py verify

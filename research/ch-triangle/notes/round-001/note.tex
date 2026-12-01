@@ -1,0 +1,100 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\textwidth}{160mm}
+\setlength{\oddsidemargin}{0mm}
+\setlength{\textheight}{250mm}
+\setlength{\topmargin}{-12mm}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\title{Boundary constructions and local search diagnostics\\
+\large A research notebook for the directed triangle threshold}
+\author{GPT-assisted research notebook\\Repository maintainer: DrEli7}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+\begin{center}\textbf{Research note. No new mathematical result claimed.}\\
+Not peer reviewed. The original problem remains unresolved here.\end{center}
+\begin{abstract}
+We document a reproducible baseline for the directed triangle case of the
+Caccetta--Haggkvist conjecture. Exact small-graph calibration, known circulant
+examples, seeded local searches, and an elementary neighborhood diagnostic are
+recorded with frozen inputs. No new theorem, counterexample, or numerical bound
+is claimed. An absence of witnesses in the heuristic search is not a proof.
+\end{abstract}
+\section{Original question and scope}
+An oriented graph is a finite digraph with no loops, multiple arcs, or antiparallel
+pair. The target asks whether every nonempty oriented graph $D$ on $n$ vertices
+with $3d^+(v)\ge n$ for every vertex $v$ contains a directed triangle.
+The sufficient threshold $0.3465n$ is established in~\cite{HKN}.
+A recent primary preprint still describes the general conjecture as open while
+studying sufficiently long exact cycles~\cite{GJK}. The status check was bounded
+and dated; it cannot establish an absolute priority claim.
+\section{Boundary constructions, reproduced}
+Let $C(n,d)$ have vertex set $\mathbb Z/n\mathbb Z$ and arcs $u\to u+s$ for
+$1\le s\le d$. For $n\ge2d+1$ this is an oriented graph with outdegree $d$.
+If $n=3d+1$, a directed triangle would have three positive steps summing to a
+multiple of $n$, although their sum lies between $3$ and $3d$. There is no such
+triangle. This is a known sharpness-type construction below the target threshold.
+
+If $n=3d$, the three steps must all equal $d$. Thus the step-$d$ arcs form exactly
+$d$ disjoint directed triangles. These facts are baseline calculations and carry
+no novelty claim.
+\newpage
+\section{Exact calibration and seeded searches}
+Two independently expressed integer triangle counters agree on all 59,809
+labeled oriented graphs of orders one through five. These small cases calibrate
+the implementation and do not extend known results.
+The search preserves exact outdegree $d$ by replacing one outgoing arc at a time.
+It forbids digons and permits some uphill moves via a seeded discrete annealing
+rule. Each seed attempts 2500 iterations, and all seeds start at $C(3d,d)$.
+This shared initialization limits diversity. Saved best graphs are checked again
+by direct enumeration of unordered vertex triples.
+\begin{center}\begin{tabular}{rrrr}
+$n$ & $d$ & seeds & fewest triangles found\\\hline
+18 & 6 & 12 & 6 \\
+21 & 7 & 12 & 7 \\
+24 & 8 & 12 & 8 \\
+\end{tabular}\end{center}
+No counterexample was found. The searches are heuristic, so they prove no
+nonexistence result and yield no certified new lower bound.
+\section{A diagnostic for single-arc descent}
+For $d\ge2$, consider a legal single-arc replacement at $u$ in $C(3d,d)$.
+The new arc must have step $s\in\{d+1,\ldots,2d-1\}$. It creates $s-d+1$
+triangles: their remaining two steps sum to $3d-s$, with each step in $[1,d]$.
+Deleting the old arc destroys one triangle if its step was $d$, and none
+otherwise. The net change is at least one. Consequently the starting graph is a
+strict local minimum for this specific neighborhood. This elementary observation
+is not claimed to be novel; it does not imply global optimality.
+\begin{center}\begin{tabular}{rrr}
+$n$ & legal replacements checked & smallest increase\\\hline
+18 & 540 & 1 \\
+21 & 882 & 1 \\
+24 & 1344 & 1 \\
+\end{tabular}\end{center}
+The next useful direction is a structured study of coordinated moves or degree
+and neighborhood constraints. Adding seeds alone does not address the barrier.
+Even an exhaustive local-move barrier remains a diagnostic rather than a solution.
+\section{Provenance and limitations}
+The source, exact adjacency rows, seed values, parameters and SHA-256 manifests
+are available in the public repository. The search run is
+\texttt{ch-20261201T132416Z-3586baf8}; the diagnostic run is \texttt{diagnostic-20261201T132709Z-6dd54fac}.
+Run \texttt{python harness.py verify} to check saved hashes and witnesses, and
+\texttt{python -m unittest discover -s tests -v} for the regression suite.
+The harness also supports deterministic replay of the search snapshot.
+
+Research and adversarial checking were performed by the current GPT conversation;
+this is not independent expert review. Software checks establish the stated
+finite evidence and provenance, not the truth of the open conjecture.
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{HKN} J. Hladky, D. Kral and S. Norin.
+Counting flags in triangle-free digraphs.
+\emph{Combinatorica} 37 (2017), 49--76.
+\href{https://arxiv.org/abs/0908.2791v4}{arXiv:0908.2791v4}.
+\bibitem{GJK} A. Grzesik, J. Jaworska and P. Kuc.
+Minimum outdegree forcing directed cycles. Preprint, 17 November 2026.
+\href{https://arxiv.org/abs/2611.22909}{arXiv:2611.22909}.
+\end{thebibliography}
+\endgroup
+\end{document}

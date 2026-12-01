@@ -1,0 +1,13 @@
+{
+  "run_id": "diagnostic-20261201T132709Z-6dd54fac",
+  "problem_id": "ch-triangle",
+  "executor": "current-chat-gpt",
+  "finished_at": "2026-12-01T13:27:10+00:00",
+  "results_path": "runs/diagnostic-20261201T132709Z-6dd54fac/results.json",
+  "artifacts": {
+    "runs/diagnostic-20261201T132709Z-6dd54fac/code/diagnostics.py": "155c0e148d0408ce4ceff28ef1322e163bcdbcacc0c6ccdb0c9ad1d9617bc391",
+    "runs/diagnostic-20261201T132709Z-6dd54fac/code/graphs.py": "5388eb7724b5ababa5645aea2ddeca06de6981b760d51bc26b1195db224fc633",
+    "runs/diagnostic-20261201T132709Z-6dd54fac/results.json": "ca8ac1cd0f7f702d4857e5e86b2c45e05f4d82f8d8ebbb5815cc94b2a14e739e"
+  },
+  "candidate_hash": "61f7bec690fecd6bcc53462ce1c42b930c9aa0f92c11f8a29c56ff4d22dcffb2"
+}

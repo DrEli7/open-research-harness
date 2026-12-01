@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this software for the workflow; cite each future research result separately."
+title: "Open Research Harness"
+type: software
+version: 0.1.0
+date-released: 2026-12-01
+authors:
+  - name: "DrEli7"
+repository-code: "https://github.com/DrEli7/open-research-harness"
+license: MIT
+abstract: "Evidence-preserving GPT research workflow, exact computational diagnostics, and reviewed publication gates. No open-problem resolution is claimed by the software release."

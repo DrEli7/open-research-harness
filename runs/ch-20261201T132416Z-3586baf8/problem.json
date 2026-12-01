@@ -1,0 +1,66 @@
+{
+  "id": "ch-triangle",
+  "title": "Caccetta-Haggkvist conjecture: directed triangle threshold",
+  "domain": "extremal combinatorics / theoretical computer science",
+  "state": "active",
+  "statement": {
+    "text": "Every finite nonempty oriented graph D on n vertices with minimum outdegree at least n/3 contains a directed 3-cycle.",
+    "quantifiers": "For all integers n >= 1 and all loopless directed graphs with no parallel arcs or antiparallel pair; if 3*d_plus(v) >= n for every vertex v, there exist three distinct vertices a,b,c with arcs a->b, b->c, c->a.",
+    "source_url": "https://arxiv.org/abs/0908.2791v4",
+    "locator": "Introduction, Caccetta-Haggkvist triangle case; compare the abstract's proved 0.3465 threshold"
+  },
+  "open_status": {
+    "assessment": "supported_open",
+    "checked_at": "2026-12-01T13:15:32+00:00",
+    "basis": "A November 2026 primary preprint still identifies the Caccetta-Haggkvist conjecture as open and treats sufficiently long exact cycles. Bounded searches found no resolution of the one-third triangle case. This is not a guarantee of global novelty."
+  },
+  "scores": {
+    "significance": 5,
+    "tractability": 2,
+    "verifiability": 5
+  },
+  "score_rationale": "A classical structural conjecture connecting local degree to short directed cycles. Full resolution is difficult; explicit witnesses admit small exact independent verifiers.",
+  "stalled_rounds": 0,
+  "sources": [
+    {
+      "title": "Counting flags in triangle-free digraphs",
+      "authors": "Jan Hladky, Daniel Kral, Sergey Norin",
+      "url": "https://arxiv.org/abs/0908.2791v4",
+      "primary": true,
+      "version": "v4, 22 February 2016; Combinatorica 37 (2017), 49-76",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "locator": "Abstract and introduction",
+      "finding": "Proves a sufficient minimum-outdegree threshold of 0.3465*n; this is strictly larger than n/3."
+    },
+    {
+      "title": "Minimum outdegree forcing directed cycles",
+      "authors": "Andrzej Grzesik, Justyna Jaworska, Piotr Kuc",
+      "url": "https://arxiv.org/abs/2611.22909",
+      "primary": true,
+      "version": "v1, 17 November 2026",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "locator": "Abstract",
+      "finding": "Still calls the general conjecture open; its result concerns sufficiently large exact cycle lengths, so it does not settle the directed triangle case."
+    }
+  ],
+  "searches": [
+    {
+      "query": "site.arxiv.org Caccetta conjecture 2026",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "source_urls": [
+        "https://arxiv.org/abs/2611.22909"
+      ],
+      "finding": "Located a recent primary statement that the conjecture remains open."
+    },
+    {
+      "query": "site.arxiv.org Caccetta triangle 2026 2025; Caccetta supersaturation triangles",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "source_urls": [
+        "https://arxiv.org/abs/0908.2791v4"
+      ],
+      "finding": "No accepted resolution located in these bounded searches. Older work supplies a baseline, not a new contribution. Search results alone do not certify absence of prior work."
+    }
+  ],
+  "next_action": "Calibrate exact graph verifiers, reproduce the n=3d+1 sharpness family, and search n=3d for d=6,7,8. Save failures and witnesses; derive structural constraints before launching further searches.",
+  "claim_status": "no_new_result"
+}

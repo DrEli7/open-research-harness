@@ -1,0 +1,47 @@
+{
+  "id": "seymour-original",
+  "title": "Seymour's original second neighborhood conjecture",
+  "domain": "graph theory",
+  "state": "rejected",
+  "statement": {
+    "text": "Every nonempty finite oriented graph has a vertex with at least as many vertices at directed distance exactly two as at distance one.",
+    "quantifiers": "For every nonempty finite oriented graph D there exists v with |N++(v)| >= |N+(v)|, with strict directed distance two.",
+    "source_url": "https://arxiv.org/html/2611.32872v1",
+    "locator": "Theorem 1.1"
+  },
+  "open_status": {"assessment": "resolved_in_prior_work", "checked_at": "2026-12-01T13:15:32+00:00"},
+  "scores": {"significance": 5, "tractability": 1, "verifiability": 4},
+  "stalled_rounds": 0,
+  "sources": [
+    {
+      "title": "A proof of Seymour's second-neighborhood conjecture",
+      "authors": "OpenAI",
+      "url": "https://github.com/openai/math/tree/main/preprints/A-proof-of-Seymours-second-neighborhood-conjecture-September-23-2026",
+      "primary": true,
+      "version": "23 September 2026",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "locator": "Abstract; paper and accompanying proof materials",
+      "finding": "Contains a pre-existing claimed full resolution. This harness has not independently rebuilt its formalization."
+    },
+    {
+      "title": "A short proof of Seymour's Second Neighborhood Conjecture",
+      "url": "https://arxiv.org/html/2611.32872v1",
+      "primary": true,
+      "version": "v1, 24 November 2026",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "locator": "Abstract and Theorem 1.1",
+      "finding": "Gives an alternative proof and expressly identifies the conjecture as recently proved."
+    }
+  ],
+  "searches": [
+    {
+      "query": "site.arxiv.org second neighborhood conjecture 2026",
+      "checked_at": "2026-12-01T13:15:32+00:00",
+      "source_urls": ["https://arxiv.org/abs/2611.32872"],
+      "finding": "Recent resolution makes the original conjecture ineligible for new open-problem research."
+    }
+  ],
+  "rejection_reason": "Prior full resolution and subsequent alternative proof found; do not relabel an old open problem as unsolved.",
+  "next_action": "Keep excluded; reuse only with attribution as a known theorem or verifier calibration.",
+  "claim_status": "prior_work"
+}

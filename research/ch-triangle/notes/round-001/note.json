@@ -1,0 +1,18 @@
+{
+  "kind": "research_note",
+  "new_mathematical_result": false,
+  "peer_reviewed": false,
+  "search_run": "ch-20261201T132416Z-3586baf8",
+  "diagnostic_run": "diagnostic-20261201T132709Z-6dd54fac",
+  "generated_at": "2026-12-01T13:31:20+00:00",
+  "artifacts": {
+    "research/ch-triangle/notes/round-001/note.md": "7a39e1647b3eac16d30e50fd38e0f5f5d0eb2d506725d80695a102e124fd1449",
+    "research/ch-triangle/notes/round-001/note.pdf": "cb0a20487c9a196718fbbf0d163e3389ee4b981fbba48abda1fc1ab4f64bb772",
+    "research/ch-triangle/notes/round-001/note.tex": "d25e307e4b9edcfdbf36aab20a420e3f9836b2ff99a7430d6147b81518b5fb8c",
+    "research/ch-triangle/notes/round-001/references.bib": "b2b07fd017f0b440806e2d3847ceacf0fa5121cabd29d550dd878bd6206aa35f"
+  },
+  "pdf_visual_review": "passed",
+  "pdf_visual_reviewed_at": "2026-12-01T13:31:53+00:00",
+  "pdf_pages": 2,
+  "review_basis": "Rendered and visually inspected both final PDF pages: text, tables, formulas, references and page numbers are legible without clipping or overlap."
+}
