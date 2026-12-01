@@ -1,0 +1,16 @@
+{
+  "run_id": "qnarayana-boundary-round-004",
+  "problem_id": "super-narayana-row-log-concavity",
+  "executor": "current-chat-gpt",
+  "started_at": "2026-12-01T16:51:28+00:00",
+  "finished_at": "2026-12-01T16:51:28+00:00",
+  "results_path": "runs/qnarayana-boundary-round-004/results.json",
+  "artifacts": {
+    "runs/qnarayana-boundary-round-004/code/qnarayana.py": "da2536b48969fa9645d8795b88a063dfd79fc8444197108a7b75dfe4d0f33e4e",
+    "runs/qnarayana-boundary-round-004/code/qnarayana_boundary.py": "d5688ac923bf54db93323c18fa807a8d83fb929b688bdc127396a3788802997a",
+    "runs/qnarayana-boundary-round-004/results.json": "9d8ea1611958dce16e8fe77a57ab41b8ca390b4193770937d6672443a953e86c"
+  },
+  "candidate_hash": "458dbe9278b70d9976495ac0e92a627245cdb0dac81f87f7a1e5c6e3d318da99",
+  "elapsed_seconds": 0.061487099999794737,
+  "conclusion": "24 exact identity checks passed; general partial proofs are separate; no full conjecture or novelty claim"
+}

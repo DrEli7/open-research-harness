@@ -23,6 +23,7 @@ from research_harness.diagnostics import single_arc_profile, verify_two_arc_prof
 from research_harness.notes import build_baseline_note
 from research_harness.validation import check, require_validation
 from research_harness.publish import audit_releases, public_files, publish, release
+from research_harness.qnarayana_boundary import verify_identity_evidence
 
 ROOT = Path(__file__).resolve().parent
 
@@ -91,6 +92,8 @@ def verify(root, require_visual_review=True):
                         or results.get("is_new_mathematical_result") is not False
                         or results.get("counterexamples_found") != 0):
                     raise EvidenceError("Super-Narayana calibration has invalid scope or case accounting")
+            elif results.get("kind") == "exact_boundary_identity_checks":
+                verify_identity_evidence(results)
             else:
                 raise EvidenceError("A new super-Narayana counterexample needs its own exact verifier")
         checked_runs += 1

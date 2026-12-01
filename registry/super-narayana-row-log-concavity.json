@@ -75,12 +75,12 @@
       "finding": "Compared precise definitions and theorem scopes; found a prior resolution of Conjecture 3, but no full Conjecture 2 resolution in this bounded primary-source search."
     }
   ],
-  "next_action": "Study a noncentral difference, starting with k=1 and width n-m>=4; find a uniform quotient-positivity or Schur/path representation, or an exact negative coefficient. Do not repeat or merely enlarge the n<=20 scan.",
-  "claim_status": "no_new_result",
+  "next_action": "Seek a uniform cyclotomic-interval positivity principle extending the boundary identities; alternatively study m=2,k=2 for all widths. Do not repeat known central cases, the n<=20 calibration, or the completed m=2,3 boundary checks.",
+  "claim_status": "internal_partial_proof_novelty_uncertified",
   "last_round": {
-    "at": "2026-12-01T15:38:42+00:00",
-    "run": "qnarayana-round-003",
-    "note": "research/super-narayana-row-log-concavity/round-003.md",
-    "finding": "Central inequalities reduce to known symmetry/unimodality. Exact bounded calibration checked 1771 polynomials and 1330 differences without a counterexample; this is not a proof."
+    "at": "2026-12-01T16:53:59+00:00",
+    "run": "qnarayana-boundary-round-004",
+    "note": "research/super-narayana-row-log-concavity/round-004-boundary-identities.md",
+    "finding": "Written cancellation-free proofs close the k=1 boundary for all widths at m=2,3. Twenty-four original-formula identity checks passed. Full conjecture and novelty remain unproved."
   }
 }

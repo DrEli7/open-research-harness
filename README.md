@@ -6,6 +6,8 @@ GPT 驱动的开放问题研究工作流：筛选有研究价值的问题、核�
 
 当前主攻已转到 [super-Narayana 行的逐项 q-log-concavity 猜想](research/super-narayana-row-log-concavity/round-003.md)，来自 arXiv:2505.09821v1 Conjecture 2。第三轮核查排除了同文已被后续论文解决的 Conjecture 3，停放了缺少新路线的 CH 局部搜索，并完成新问题的精确校准。完整原题仍未解决；[选题裁决](research/intake/round-003-selection.md)记录了依据。
 
+第四轮给出了 [m=2、m=3 的边界差分正性恒等式](research/super-narayana-row-log-concavity/round-004-boundary-identities.md)，书面论证覆盖这些固定 m 下的全部宽度与 k=1，24 组精确恒等式检查通过。这是范围有限且新颖性未认证的内部进展，尚未进入成果论文目录。
+
 [研究协议](docs/PROTOCOL.md) · [当前进度与下一步](docs/CONTINUATION.md) · [首轮研究记录](research/ch-triangle/notes/round-001/note.md) · [PDF](research/ch-triangle/notes/round-001/note.pdf) · [论文目录](papers/README.md)
 
 ## 如何运行

@@ -1,4 +1,4 @@
-# Checkpoint - 1 December 2026 - Round 003
+# Checkpoint - 2 December 2026 - Round 004
 
 Scheduled stop: the user requested 2 December 2026 at 08:00 Asia/Shanghai,
 equivalently 2026-12-02T00:00:00Z. Stop both research and automatic publication then.
@@ -74,6 +74,24 @@ The main bottleneck is a uniform positivity argument surviving the shared ration
 normalization, or an exact negative coefficient. Seek a valid Schur/path identity,
 cancellation-free quotient, or another structural argument preserving every quantifier.
 
+Round 004 now supplies written positive identities for the k=1 boundary at m=2 and
+m=3 for every width r>=2, plus the reflected index k=r-1. Read
+`research/super-narayana-row-log-concavity/round-004-boundary-identities.md` before
+starting new work. At m=2, even widths cancel interval factors directly; odd widths
+use two explicitly nonnegative differences. At m=3, each signed factor 1-q+q^2 is
+absorbed by a q-interval, leaving an explicit positive product. These are limited
+partial proofs, not the full conjecture, and novelty is not certified.
+
+The new frozen run `qnarayana-boundary-round-004` compares the proposed forms with
+the original Gaussian quotient at 24 chosen pairs, including both parity branches;
+all exact coefficient vectors match. These are new identity checks motivated by the
+new algebra, not an enlarged baseline scan. Do not rerun them unchanged.
+
+Next seek a uniform version of the interval-absorption mechanism, or inspect the first
+uncovered m=2,k=2 family. The m>=4 boundary and all other uncovered noncentral indices
+remain open here. Do not accumulate one small parameter lemma after another without
+a credible route to a significant original contribution. No result paper is released.
+
 Do not work on the original paper's Conjecture 3 as a new target: Zeng's
 arXiv:2610.28691v2 Remark 9.17 explicitly proves the classical t-log-convexity statement
 and strengthens it to coefficientwise Hankel total positivity. The registry excludes it.
@@ -127,10 +145,11 @@ repository alone uses direct GitHub connectivity and the existing `gh auth git-c
 helper, avoiding a stale localhost proxy and a hanging unrelated credential flow. Global
 Git, account, ChatGPT and GoFlow configuration were left unchanged.
 
-The current regression suite has 42 passing tests, bound to code hash
-`16f57a06f930dcde7f03da5b0168119493abbc6f822565665beaae472d2868b2` in
-`runs/validation-16f57a06f930dcde/`. This includes the exact stop boundary and timezone
-checks. Current `verify` checks saved witnesses, snapshot
+The current regression suite has 46 passing tests, bound to code hash
+`31f0fbdcf691263e79f8dded365b601a088f6e914439bb204f118ff6854a08d0` in
+`runs/validation-31f0fbdcf691263e/`. This includes the stop boundary/timezone checks,
+positive-form identity checks and rejection of altered or overstated boundary evidence.
+Current `verify` checks saved witnesses, snapshot
 hashes and calibration case accounting without rerunning the unchanged full probes.
 The same heartbeat was updated through the app tool to remove its obsolete two-arc
 priority and use this new checkpoint. Its status remained ACTIVE; no new task was created.
