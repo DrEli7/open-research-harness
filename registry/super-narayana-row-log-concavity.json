@@ -1,0 +1,86 @@
+{
+  "id": "super-narayana-row-log-concavity",
+  "title": "Rodelet-Causse--Tevlin super-Narayana row q-log-concavity",
+  "domain": "algebraic and enumerative combinatorics",
+  "state": "active",
+  "statement": {
+    "text": "For all nonnegative integers m<=n and every 1<=k<=n-m-1, N(n,m,k;q)^2-N(n,m,k-1;q)N(n,m,k+1;q) has nonnegative integer coefficients, where N=G(2m,m;q)G(n,k;q)G(n,k+m;q)/G(n,m;q) and G is the Gaussian binomial.",
+    "quantifiers": "All integers n>=0, 0<=m<=n, and interior 1<=k<n-m; the original unshifted polynomials and coefficientwise nonnegative order in the formal variable q. Zero coefficients are permitted; no assertion is made at nonexistent interior indices.",
+    "source_url": "https://arxiv.org/html/2505.09821v1",
+    "locator": "Section 6.4, Conjecture 2; original formula equation (87)"
+  },
+  "open_status": {
+    "assessment": "supported_open",
+    "checked_at": "2026-12-01T15:38:42+00:00",
+    "basis": "Original published conjecture checked against November primary follow-ups. The classical Conjecture 3 is explicitly resolved and row unimodality is known; neither checked follow-up proves this coefficientwise quadratic assertion. No other resolution was located in the bounded search; global novelty is not guaranteed."
+  },
+  "scores": {
+    "significance": 4,
+    "tractability": 3,
+    "verifiability": 5
+  },
+  "score_rationale": "An original infinite-parameter coefficient-positivity conjecture for q-super-Catalan refinements, with precise formulas and exact certificate verification. The score is an editorial assessment, not a probability of solution.",
+  "stalled_rounds": 0,
+  "sources": [
+    {
+      "title": "q-Super Catalan Numbers: Combinatorial identities, Generating Functions, and Narayana Refinements",
+      "authors": "Arthur Rodelet-Causse and Lenny Tevlin",
+      "url": "https://arxiv.org/html/2505.09821v1",
+      "primary": true,
+      "version": "arXiv:2505.09821v1; Advances in Applied Mathematics 169 (2025), 102911",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "locator": "Definition 2, equation (87), Section 6.4 Conjecture 2",
+      "finding": "Explicitly poses coefficientwise q-log-concavity of the original super-Narayana row."
+    },
+    {
+      "title": "Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels",
+      "authors": "Jiang Zeng",
+      "url": "https://arxiv.org/html/2610.28691v2",
+      "primary": true,
+      "version": "v2, 13 November 2026",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "locator": "Remark 9.17 and the paragraph distinguishing formal-q questions",
+      "finding": "Explicitly resolves the classical Conjecture 3. It distinguishes that limit from coefficientwise q-log-concavity."
+    },
+    {
+      "title": "q-gamma-positivity of two q-Narayana polynomials",
+      "authors": "Lenny Tevlin",
+      "url": "https://arxiv.org/html/2611.15811v1",
+      "primary": true,
+      "version": "v1, 11 November 2026",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "locator": "Section 6, Corollary 2",
+      "finding": "Proves row symmetry and coefficientwise unimodality in k, which is weaker than the target quadratic log-concavity difference."
+    }
+  ],
+  "searches": [
+    {
+      "query": "m-Narayana log-convex; generalized Narayana Stieltjes",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "source_urls": [
+        "https://arxiv.org/html/2505.09821v1",
+        "https://arxiv.org/html/2610.28691v2",
+        "https://arxiv.org/html/2611.15811v1"
+      ],
+      "finding": "Compared precise definitions and theorem scopes; found a prior resolution of Conjecture 3, but no full Conjecture 2 resolution in this bounded primary-source search."
+    },
+    {
+      "query": "Rodelet log-concavity; Tevlin log-concavity conjecture; 2505.09821 Conjecture 2",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "source_urls": [
+        "https://arxiv.org/html/2505.09821v1",
+        "https://arxiv.org/html/2610.28691v2",
+        "https://arxiv.org/html/2611.15811v1"
+      ],
+      "finding": "Compared precise definitions and theorem scopes; found a prior resolution of Conjecture 3, but no full Conjecture 2 resolution in this bounded primary-source search."
+    }
+  ],
+  "next_action": "Study a noncentral difference, starting with k=1 and width n-m>=4; find a uniform quotient-positivity or Schur/path representation, or an exact negative coefficient. Do not repeat or merely enlarge the n<=20 scan.",
+  "claim_status": "no_new_result",
+  "last_round": {
+    "at": "2026-12-01T15:38:42+00:00",
+    "run": "qnarayana-round-003",
+    "note": "research/super-narayana-row-log-concavity/round-003.md",
+    "finding": "Central inequalities reduce to known symmetry/unimodality. Exact bounded calibration checked 1771 polynomials and 1330 differences without a counterexample; this is not a proof."
+  }
+}

@@ -2,7 +2,7 @@
   "id": "ch-triangle",
   "title": "Caccetta-Haggkvist conjecture: directed triangle threshold",
   "domain": "extremal combinatorics / theoretical computer science",
-  "state": "active",
+  "state": "parked",
   "statement": {
     "text": "Every finite nonempty oriented graph D on n vertices with minimum outdegree at least n/3 contains a directed 3-cycle.",
     "quantifiers": "For all integers n >= 1 and all loopless directed graphs with no parallel arcs or antiparallel pair; if 3*d_plus(v) >= n for every vertex v, there exist three distinct vertices a,b,c with arcs a->b, b->c, c->a.",
@@ -20,7 +20,7 @@
     "verifiability": 5
   },
   "score_rationale": "A classical structural conjecture connecting local degree to short directed cycles. Full resolution is difficult; explicit witnesses admit small exact independent verifiers.",
-  "stalled_rounds": 2,
+  "stalled_rounds": 3,
   "sources": [
     {
       "title": "Counting flags in triangle-free digraphs",
@@ -61,7 +61,7 @@
       "finding": "No accepted resolution located in these bounded searches. Older work supplies a baseline, not a new contribution. Search results alone do not certify absence of prior work."
     }
   ],
-  "next_action": "Choose a structurally different attack or screen another precise valuable open problem. Do not repeat local-neighborhood benchmarks; park after a third stalled round.",
+  "next_action": "Preserve existing diagnostics; resume only with a structurally different credible approach to the original statement, not more local-neighborhood calibration.",
   "claim_status": "no_new_result",
   "last_round": {
     "completed_at": "2026-12-01T15:23:37+00:00",
@@ -69,5 +69,6 @@
     "run": "two-arc-round-002",
     "review": "research/ch-triangle/round-002-two-arc.md",
     "finding": "Completed the two-arc local-neighborhood subproblem including coordinated reversals; no new conclusion about the original conjecture."
-  }
+  },
+  "park_reason": "Three cycles without progress on the original conjecture. Single- and two-arc descent around the same circulant do not supply a credible new-result route; active research moved to a precise algebraic-combinatorics conjecture."
 }

@@ -1,0 +1,18 @@
+{
+  "run_id": "qnarayana-round-003",
+  "problem_id": "super-narayana-row-log-concavity",
+  "started_at": "2026-12-01T15:32:20+00:00",
+  "finished_at": "2026-12-01T15:32:26+00:00",
+  "elapsed_seconds": 5.454127999997581,
+  "executor": "current-chat-gpt",
+  "parameters": {
+    "max_n": 20
+  },
+  "results_path": "runs/qnarayana-round-003/results.json",
+  "artifacts": {
+    "runs/qnarayana-round-003/code/qnarayana.py": "da2536b48969fa9645d8795b88a063dfd79fc8444197108a7b75dfe4d0f33e4e",
+    "runs/qnarayana-round-003/results.json": "11b1f29a2a4e64aa45c7ec7276fe20d214af20321d32a486bcbb6cf1b7bc8315"
+  },
+  "candidate_hash": "db1a17cc3d665ebc835edf90832b2687528c5e7fcc2fd85c37c03a4421e13fe0",
+  "conclusion": "bounded exact calibration; no universal proof"
+}

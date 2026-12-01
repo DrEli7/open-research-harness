@@ -1,0 +1,69 @@
+{
+  "id": "super-narayana-classical-log-convexity",
+  "title": "Classical super-Narayana t-log-convexity (Conjecture 3)",
+  "domain": "algebraic combinatorics",
+  "state": "rejected",
+  "statement": {
+    "text": "For every fixed integer m>=0, the polynomials P_n(t)=sum_k binom(2m,m)binom(n,k)binom(n,k+m)/binom(n,m) t^k, n>=m, form a coefficientwise t-log-convex sequence.",
+    "quantifiers": "For every m>=0 and n>=m+1, P_(n-1)(t)P_(n+1)(t)-P_n(t)^2 has nonnegative coefficients, with the original P_n and full index range.",
+    "source_url": "https://arxiv.org/html/2505.09821v1",
+    "locator": "Equation (76), Section 6.4 Conjecture 3"
+  },
+  "open_status": {
+    "assessment": "prior_resolution_found",
+    "checked_at": "2026-12-01T15:38:42+00:00"
+  },
+  "scores": {
+    "significance": 4,
+    "tractability": 3,
+    "verifiability": 5
+  },
+  "stalled_rounds": 0,
+  "sources": [
+    {
+      "title": "q-Super Catalan Numbers: Combinatorial identities, Generating Functions, and Narayana Refinements",
+      "authors": "Arthur Rodelet-Causse and Lenny Tevlin",
+      "url": "https://arxiv.org/html/2505.09821v1",
+      "primary": true,
+      "version": "arXiv:2505.09821v1; Advances in Applied Mathematics 169 (2025), 102911",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "locator": "Equation (76), Section 6.4 Conjecture 3",
+      "finding": "Original classical t-log-convexity question."
+    },
+    {
+      "title": "Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels",
+      "authors": "Jiang Zeng",
+      "url": "https://arxiv.org/html/2610.28691v2",
+      "primary": true,
+      "version": "v2, 13 November 2026",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "locator": "Remark 9.17 and the paragraph distinguishing formal-q questions",
+      "finding": "Explicitly resolves the classical Conjecture 3. It distinguishes that limit from coefficientwise q-log-concavity."
+    }
+  ],
+  "searches": [
+    {
+      "query": "m-Narayana log-convex; generalized Narayana Stieltjes",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "source_urls": [
+        "https://arxiv.org/html/2505.09821v1",
+        "https://arxiv.org/html/2610.28691v2",
+        "https://arxiv.org/html/2611.15811v1"
+      ],
+      "finding": "Compared precise definitions and theorem scopes; found a prior resolution of Conjecture 3, but no full Conjecture 2 resolution in this bounded primary-source search."
+    },
+    {
+      "query": "Rodelet log-concavity; Tevlin log-concavity conjecture; 2505.09821 Conjecture 2",
+      "checked_at": "2026-12-01T15:38:42+00:00",
+      "source_urls": [
+        "https://arxiv.org/html/2505.09821v1",
+        "https://arxiv.org/html/2610.28691v2",
+        "https://arxiv.org/html/2611.15811v1"
+      ],
+      "finding": "Compared precise definitions and theorem scopes; found a prior resolution of Conjecture 3, but no full Conjecture 2 resolution in this bounded primary-source search."
+    }
+  ],
+  "rejection_reason": "Zeng arXiv:2610.28691v2 Remark 9.17 expressly proves this exact conjecture and strengthens it to coefficientwise Hankel total positivity. A new proof would overlap prior work; no formal build is claimed here.",
+  "next_action": "Keep excluded as a new target; use only as cited prior work. Do not confuse this classical specialization with formal-q row log-concavity.",
+  "claim_status": "prior_work"
+}

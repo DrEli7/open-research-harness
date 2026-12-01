@@ -1,0 +1,11 @@
+{
+  "kind": "bounded_exact_calibration",
+  "max_n": 20,
+  "rows": 231,
+  "polynomials_checked": 1771,
+  "inequalities_checked": 1330,
+  "independent_integer_product_checks": 1771,
+  "counterexamples_found": 0,
+  "is_proof_of_universal_statement": false,
+  "is_new_mathematical_result": false
+}

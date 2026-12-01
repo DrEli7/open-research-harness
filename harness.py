@@ -11,6 +11,7 @@ import shutil
 import sys
 import time
 import uuid
+from math import comb
 from pathlib import Path
 
 from research_harness.core import (EvidenceError, check_manifest, digest, load_problems,
@@ -61,6 +62,19 @@ def verify(root, require_visual_review=True):
         if results.get("scope") == "exact finite local-neighborhood diagnostic only":
             for profile in results["profiles"]:
                 verify_two_arc_profile(profile)
+        if record.get("problem_id") == "super-narayana-row-log-concavity":
+            if results.get("kind") == "bounded_exact_calibration":
+                bound = results["max_n"]
+                expected = {"rows": comb(bound + 2, 2), "polynomials_checked": comb(bound + 3, 3),
+                            "inequalities_checked": comb(bound + 1, 3),
+                            "independent_integer_product_checks": comb(bound + 3, 3)}
+                if (any(results.get(k) != v for k, v in expected.items())
+                        or results.get("is_proof_of_universal_statement") is not False
+                        or results.get("is_new_mathematical_result") is not False
+                        or results.get("counterexamples_found") != 0):
+                    raise EvidenceError("Super-Narayana calibration has invalid scope or case accounting")
+            else:
+                raise EvidenceError("A new super-Narayana counterexample needs its own exact verifier")
         checked_runs += 1
     for path in (root / "research").glob("*/notes/*/note.json"):
         note = read_json(path)

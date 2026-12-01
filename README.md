@@ -4,6 +4,8 @@ GPT 驱动的开放问题研究工作流：筛选有研究价值的问题、核�
 
 **当前没有发布新定理论文。首轮交付是研究基础设施、可复现实验和明确标注的研究记录。** 有限搜索没有找到反例，不等于问题已被解决。
 
+当前主攻已转到 [super-Narayana 行的逐项 q-log-concavity 猜想](research/super-narayana-row-log-concavity/round-003.md)，来自 arXiv:2505.09821v1 Conjecture 2。第三轮核查排除了同文已被后续论文解决的 Conjecture 3，停放了缺少新路线的 CH 局部搜索，并完成新问题的精确校准。完整原题仍未解决；[选题裁决](research/intake/round-003-selection.md)记录了依据。
+
 [研究协议](docs/PROTOCOL.md) · [当前进度与下一步](docs/CONTINUATION.md) · [首轮研究记录](research/ch-triangle/notes/round-001/note.md) · [PDF](research/ch-triangle/notes/round-001/note.pdf) · [论文目录](papers/README.md)
 
 ## 如何运行

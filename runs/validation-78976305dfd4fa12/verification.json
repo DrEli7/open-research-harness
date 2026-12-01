@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-01T15:38:44+00:00",
+  "exit_code": 0,
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "code_artifacts": {
+    ".gitattributes": "dd3124757fe8547a5d880aa31f8990e6e41b8530d0ae82153834f5c1a2a7a106",
+    "docs/ci-template.yml": "62b08fc630bcfc6179f6d9366fda4e4d9f4cc2a31d101ff71ec400ce5a8c7c50",
+    "harness.py": "95b97e5d1540cb7b0cb48a23b5fd576d176cab1afab9c4294513b7d3101942da",
+    "pipeline.json": "d02819dde93f5d99a3b9d2458a6da07cd858e374e51b8b23e2db4d953317a979",
+    "research_harness/__init__.py": "4522502e6a45fbe873fafc77b8cd102cbb3f6e159be3ebd085153ac1a40cce5f",
+    "research_harness/core.py": "da08dcd38fc22ef5f2429259a37a1888af9072aea81a92db9a7a34ad5d6a1a9c",
+    "research_harness/diagnostics.py": "67c9e818c7a0b52378a16df2042a52afc7b5b4e866f282810fb64b0efe3b9daa",
+    "research_harness/graphs.py": "5388eb7724b5ababa5645aea2ddeca06de6981b760d51bc26b1195db224fc633",
+    "research_harness/notes.py": "7cccec06b678c997539881e465e254816748ee823c5ab6f6fb98483d7381bbcc",
+    "research_harness/publish.py": "50521aa979823306f2a5f0246f5cf652deefd13ac09f1ba6420c53db948d2b28",
+    "research_harness/qnarayana.py": "da2536b48969fa9645d8795b88a063dfd79fc8444197108a7b75dfe4d0f33e4e",
+    "research_harness/validation.py": "a8e6eda526faaae140f8f6da5ce398249af1aff28705db2ca93abbaf788fba46",
+    "tests/test_evidence.py": "c5c868ea5fa7f6eb55b61a5f277b9a6579e467530846b2dd7a03f6bf92a605cd",
+    "tests/test_graphs.py": "e872a62278a5ecaaa6faa715606d5af7612c4fd43d87c4e16fbd378c1d03e5cd",
+    "tests/test_operations.py": "35893a65278b8345bcbe6283e1b7e53561c3b3af230baa67e6ff75b662ee2ab7",
+    "tests/test_qnarayana.py": "8d44856bfe54c20eba0d6590890279bf5c6d0618469dedcfa76cc8280cb606f7",
+    "tests/test_two_arc.py": "6fff475cdb0311068aa39b35bcdda5ebe8734d1fbb6456700ccb8b5b1e927799"
+  },
+  "code_hash": "78976305dfd4fa12373b14f42f6d19f582d7c71405359eff9edb942160492a51",
+  "test_output_artifacts": {
+    "runs/validation-78976305dfd4fa12/tests.txt": "e9d829e6ddec8b119caf4880e4d298708ef82ba67089d4560c52110899701948"
+  },
+  "evidence": "runs/validation-78976305dfd4fa12/tests.txt"
+}
