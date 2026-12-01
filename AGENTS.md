@@ -7,6 +7,21 @@ it, save its checkpoint, and pause this workflow's heartbeat. Preserve all artif
 The deadline is recorded in `.local/control.json`; only a later explicit user
 instruction can extend it or authorize resumption.
 
+The user subsequently authorized stopping the timers and shutting down this computer
+after the current problem is finished. Continue only the current super-Narayana target;
+do not begin another problem after it. A genuine full original-scope result, accepted
+and published with remote verification, triggers early stop. Limited boundary lemmas
+do not count as completing that target. The existing 08:00 deadline remains a final
+stop even if the problem is unresolved; record that honestly and then shut down.
+Before shutdown, save the checkpoint, set enabled=false, and stop this workflow's two
+timers through the app tool. Prepare `.local/shutdown-ready.json` with the current
+shutdown_generation and reason `completed` or `deadline`. Completion also requires a
+truthful `.local/target-completion.json`. Only then launch the prepared private
+shutdown_after_research.py --execute helper in a hidden window. It waits 60 seconds,
+rechecks authorization and stopped timer states, and uses normal shutdown without force.
+Do not run the actual shutdown while either condition is unmet. The latest instructions
+replace the old stop-check prompt's earlier no-shutdown rule, not other tasks' settings.
+
 The user explicitly requested GPT execution in the current conversation and authorized
 creation of a new public GitHub repository for the research workflow and papers.
 On 1 December 2026 the user explicitly reaffirmed standing authorization for the

@@ -6,6 +6,16 @@ Budget the final cycle to finish/checkpoint before this time. `.local/control.js
 and the CLI deadline guard reject new research/publication commands at the boundary;
 a scheduled stop check pauses the same heartbeat. Keep local and GitHub artifacts.
 
+Latest completion/shutdown instruction: after the current super-Narayana problem is
+genuinely finished and its verified result is saved/published, stop both owned timers
+and shut down. Do not select another problem after completion. The existing 08:00
+deadline remains; at that point checkpoint any unresolved state, stop, and shut down.
+Partial m=2,3 boundary identities do not count as finishing the original conjecture.
+The guarded private helper and its receipt requirements are described in AGENTS.md and
+`.local/shutdown-plan.json`. Setup passed 8 eligibility checks and 7 integration checks
+with sleep/process calls mocked, plus a real dry run; no actual shutdown was started.
+Both parent and stop-check prompts were updated and read back through app metadata.
+
 Executor: current conversation's GPT, using the current ChatGPT/Codex subscription.
 The user authorized a new public repository and continued automatic research in this chat.
 No Go, Qwen, external model API, or new Codex chat is used. Do not alter global routing.
